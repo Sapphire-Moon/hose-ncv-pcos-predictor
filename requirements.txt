@@ -1,0 +1,8 @@
+gradio
+pandas
+numpy
+scikit-learn==1.8.0
+imbalanced-learn
+xgboost
+catboost
+joblib
